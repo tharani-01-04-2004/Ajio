@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJIO - Fashion & Lifestyle</title>
+    <link rel="icon" href="./ajio.jpg" >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="top-links">
+                    <a href="#" class="top-link">Track Order</a>
+                    <a href="#" class="top-link">Store Locator</a>
+                </div>
+                <div class="top-links">
+                    <a href="#" class="top-link">Customer Care</a>
+                    <a href="#" class="top-link">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-content">
+                    <div class="logo">AJIO</div>
+                    
+                    <ul class="nav-menu">
+                        <li><a href="#">ALL</a></li>
+                        <li><a href="#">MEN</a></li>
+                        <li><a href="#">WOMEN</a></li>
+                        <li><a href="#">KIDS</a></li>
+                        <li><a href="#" class="active">ACCESSORIES</a></li>
+                    </ul>
+                    
+                    <div class="nav-right">
+                        <div class="search-box">
+                            <input type="text" placeholder="Search for products, brands and more">
+                            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </div>
+                        
+                        <div class="nav-icons">
+                            <button class="icon-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                                </svg>
+                            </button>
+                            <button class="icon-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                </svg>
+                            </button>
+                            <button class="icon-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active" data-slide="0">
+                <div class="carousel-content">
+                    <h1 class="hero-title">New Season Arrivals</h1>
+                    <p class="hero-subtitle">Trending styles at up to 60% OFF</p>
+                    <button class="btn-primary">
+                        Shop Now
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="carousel-slide" data-slide="1">
+                <div class="carousel-content">
+                    <h1 class="hero-title">Summer Collection</h1>
+                    <p class="hero-subtitle">Light & Breezy Fashion</p>
+                    <button class="btn-primary">
+                        Explore
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="carousel-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Shop By Category</h2>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <img src="./men.jpg" alt="Men">
+                    <div class="category-overlay">
+                        <h3>Men</h3>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./women.jpg" alt="Women">
+                    <div class="category-overlay">
+                        <h3>Women</h3>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./kid.jpg" alt="Kids">
+                    <div class="category-overlay">
+                        <h3>Kids</h3>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./accessories.jpg" alt="Accessories">
+                    <div class="category-overlay">
+                        <h3>Accessories</h3>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <img src="./foot.jpg" alt="Footwear">
+                    <div class="category-overlay">
+                        <h3>Footwear</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Accessories Collection</h2>
+                <span class="product-count">12 Products</span>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">55% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./shirt.jpg" alt="Cotton Casual Shirt">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">ALLEN SOLLY</div>
+                        <h3 class="product-name">Cotton Casual Shirt</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹899</span>
+                            <span class="original-price">₹1999</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.3</span>
+                            <span class="rating-count">(234)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">49% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./jeans.jpg" alt="Slim Fit Denim Jeans">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">LEVIS</div>
+                        <h3 class="product-name">Slim Fit Denim Jeans</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹1799</span>
+                            <span class="original-price">₹3499</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.5</span>
+                            <span class="rating-count">(567)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">57% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./summer.jpg" alt="Floral Summer Dress">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">VERO MODA</div>
+                        <h3 class="product-name">Floral Summer Dress</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹1299</span>
+                            <span class="original-price">₹2999</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.4</span>
+                            <span class="rating-count">(189)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">60% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./kurti.jpg" alt="Designer Kurti">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">BIBA</div>
+                        <h3 class="product-name">Designer Kurti</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹999</span>
+                            <span class="original-price">₹2499</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.6</span>
+                            <span class="rating-count">(423)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">50% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./kids.jpg" alt="Kids Graphic T-Shirt">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">UCB KIDS</div>
+                        <h3 class="product-name">Kids Graphic T-Shirt</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹499</span>
+                            <span class="original-price">₹999</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.3</span>
+                            <span class="rating-count">(156)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">52% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./wallet.jpg
+                        " alt="Leather Wallet">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">TOMMY HILFIGER</div>
+                        <h3 class="product-name">Leather Wallet</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹1199</span>
+                            <span class="original-price">₹2499</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.5</span>
+                            <span class="rating-count">(312)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">44% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./watch.jpg" alt="Smart Watch">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">FOSSIL</div>
+                        <h3 class="product-name">Smart Watch</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹4999</span>
+                            <span class="original-price">₹8999</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.6</span>
+                            <span class="rating-count">(445)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span class="badge">42% OFF</span>
+                        <button class="wishlist-btn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <img src="./footwear.jpg" alt="Running Shoes">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-brand">NIKE</div>
+                        <h3 class="product-name">Running Shoes</h3>
+                        <div class="product-price">
+                            <span class="current-price">₹3499</span>
+                            <span class="original-price">₹5999</span>
+                        </div>
+                        <div class="product-rating">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                            </svg>
+                            <span>4.7</span>
+                            <span class="rating-count">(678)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="footer-title">AJIO</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Who We Are</a></li>
+                        <li><a href="#">Join Our Team</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Return Order</a></li>
+                        <li><a href="#">Cancel Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Shop</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Kids</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-title">Follow Us</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2025 AJIO. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="jio.js"></script>
+</body>
+</html>
